@@ -1,0 +1,71 @@
+{
+  "id": "two-hop",
+  "observed": [
+    [
+      "a",
+      "R",
+      "b"
+    ],
+    [
+      "b",
+      "S",
+      "x"
+    ]
+  ],
+  "candidates": [
+    [
+      "a",
+      "R",
+      "c"
+    ],
+    [
+      "c",
+      "S",
+      "y"
+    ]
+  ],
+  "query": {
+    "kind": "set",
+    "where": [
+      [
+        "a",
+        "R",
+        "?m"
+      ],
+      [
+        "?m",
+        "S",
+        "?x"
+      ]
+    ],
+    "select": [
+      "?x"
+    ]
+  },
+  "constraints": [],
+  "budget": 2,
+  "evidence": [
+    {
+      "fact": [
+        "a",
+        "R",
+        "c"
+      ],
+      "outcome": 1,
+      "source_ids": [
+        "synthetic-source-1"
+      ]
+    },
+    {
+      "fact": [
+        "c",
+        "S",
+        "y"
+      ],
+      "outcome": 0,
+      "source_ids": [
+        "synthetic-source-2"
+      ]
+    }
+  ]
+}

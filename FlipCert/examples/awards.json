@@ -1,0 +1,154 @@
+{
+  "id": "department-awards",
+  "observed": [
+    [
+      "A",
+      "award",
+      "a0"
+    ],
+    [
+      "A",
+      "award",
+      "a1"
+    ],
+    [
+      "A",
+      "award",
+      "a2"
+    ],
+    [
+      "A",
+      "award",
+      "a3"
+    ],
+    [
+      "A",
+      "award",
+      "a4"
+    ],
+    [
+      "A",
+      "award",
+      "a5"
+    ],
+    [
+      "A",
+      "award",
+      "a6"
+    ],
+    [
+      "A",
+      "award",
+      "a7"
+    ],
+    [
+      "B",
+      "award",
+      "b0"
+    ],
+    [
+      "B",
+      "award",
+      "b1"
+    ],
+    [
+      "B",
+      "award",
+      "b2"
+    ],
+    [
+      "B",
+      "award",
+      "b3"
+    ],
+    [
+      "B",
+      "award",
+      "b4"
+    ],
+    [
+      "B",
+      "award",
+      "b5"
+    ],
+    [
+      "B",
+      "award",
+      "b6"
+    ]
+  ],
+  "candidates": [
+    [
+      "B",
+      "award",
+      "b7"
+    ],
+    [
+      "B",
+      "award",
+      "b8"
+    ],
+    [
+      "B",
+      "award",
+      "b9"
+    ]
+  ],
+  "query": {
+    "kind": "argmax",
+    "where": [
+      [
+        "?department",
+        "award",
+        "?award"
+      ]
+    ],
+    "group": "?department",
+    "count_distinct": "?award",
+    "groups": [
+      "A",
+      "B"
+    ],
+    "ties": "all"
+  },
+  "constraints": [],
+  "budget": 3,
+  "evidence": [
+    {
+      "fact": [
+        "B",
+        "award",
+        "b7"
+      ],
+      "outcome": 0,
+      "source_ids": [
+        "synthetic-award-register"
+      ],
+      "reason": "Synthetic exhaustive registry explicitly excludes this award."
+    },
+    {
+      "fact": [
+        "B",
+        "award",
+        "b8"
+      ],
+      "outcome": 0,
+      "source_ids": [
+        "synthetic-award-register"
+      ],
+      "reason": "Synthetic exhaustive registry explicitly excludes this award."
+    },
+    {
+      "fact": [
+        "B",
+        "award",
+        "b9"
+      ],
+      "outcome": 0,
+      "source_ids": [
+        "synthetic-award-register"
+      ],
+      "reason": "Synthetic exhaustive registry explicitly excludes this award."
+    }
+  ]
+}

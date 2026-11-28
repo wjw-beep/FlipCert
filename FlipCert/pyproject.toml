@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flipcert"
+version = "0.1.0"
+description = "Counterexample-guided answer stabilization over incomplete knowledge graphs"
+requires-python = ">=3.10"
+dependencies = ["z3-solver==4.15.4.0"]
+
+[project.optional-dependencies]
+llm = ["torch>=2.4", "transformers>=4.45,<5", "accelerate>=0.34"]
+
+[project.scripts]
+flipcert = "flipcert.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["flipcert*"]
